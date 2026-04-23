@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Sitemap: https://dr-ayman-almis.webxmed.ma/sitemap.xml
